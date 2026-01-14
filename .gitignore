@@ -1,0 +1,14 @@
+*~
+*.py[codz]
+*.sw?
+__pycache__/
+build/
+dist/
+.venv/
+*.egg-info/
+*.egg
+htmlcov/
+.coverage
+coverage.xml
+.pytest_cache
+.ruff_cache

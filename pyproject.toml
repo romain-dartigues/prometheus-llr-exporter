@@ -1,0 +1,39 @@
+[project]
+name = "prometheus-llr-exporter"
+version = "0.1.0"
+description = "Prometheux Linux Login Records Exporter"
+readme = "README.md"
+requires-python = "~=3.14.0"
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+    "prometheus-client~=0.24.0",
+    "watchdog~=6.0.0",
+]
+
+[project.scripts]
+llr-exporter = "prometheus_llr_exporter.cli:main"
+
+[build-system]
+requires = ["uv_build~=0.9.7"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = [
+    "C",
+    "E",
+    "F",
+    "I",
+    "W",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.11",
+]
